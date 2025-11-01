@@ -9,9 +9,12 @@ import SwiftUI
 
 @main
 struct Swift_RecipeApp: App {
+    @StateObject private var recipeManager = RecipeManager()
+    
     var body: some Scene {
         WindowGroup {
             ContentView()
+                .environmentObject(recipeManager)
         }
     }
 }
